@@ -1,0 +1,418 @@
+ <!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+<meta name="format-detection" content="telephone=no" />
+<meta name="robots" content="index,follow" />
+
+	<meta property="og:type" content="website">
+	
+	<meta name="author" content="인성기공">
+	
+	<meta name="keywords" content="인성기공, 자동화설비 전문제조업체, ICE조립자동화, 하이브리드 변속기 조립자동화">
+	
+	<meta name="description" content="인성기공, 자동화설비 전문제조업체, ICE조립자동화, 하이브리드 변속기 조립자동화, ESG">
+	
+	<meta name="naver-site-verification" content="cc6143961044e1d24a75ff3bb06dc36a2a90858a" />
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="인성기공"/>
+	<meta property="og:description" content="인성기공, 자동화설비 전문제조업체, ICE조립자동화, 하이브리드 변속기 조립자동화, ESG"/>
+	<meta property="og:image" content="../naver_meta/og_image.png">
+	<meta property="og:url" content="http://insungeng21.co.kr">
+
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes">
+
+
+<title>인성기공(주)</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/default_shop.css">
+
+<link rel="stylesheet" href="css/swiper.css">
+<link rel="stylesheet" href="css/aos.css">
+
+
+<link rel="stylesheet" href="css/sub.css">
+
+
+<link rel="stylesheet" href="vendor/maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" />
+
+<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "https://insungeng21.co.kr";
+var g5_bbs_url   = "https://insungeng21.co.kr/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
+</script>
+<script src="js/jquery-1.8.3.min.js"></script>
+<script src="js/jquery.shop.menu.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/main.js"></script>
+
+
+<script src="js/common.js"></script>
+<script src="js/wrest.js"></script>
+<script src="js/placeholders.min.js"></script>
+
+
+<script src="js/all.min.js"></script>
+<script src="js/swiper.js"></script>
+
+
+<script src="include/local-forms.js"></script>
+</head>
+<body id="index">
+
+ 
+<style>
+.total_m ul ul {display:none;}
+.total_m li.open > ul {display:block;}
+</style>
+
+<div id="wrapper">
+
+
+<script src="include/layout.js" data-include="header-ko.html" data-title="인성기공(주)" data-home></script>
+
+ 
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const hd = document.getElementById("hd");
+    const sections = [
+        document.getElementById("section2"),
+        document.getElementById("section3"),
+        document.getElementById("section5")
+    ];
+
+    // 화면 너비 체크 함수
+    function checkWidth() {
+        if (window.innerWidth <= 1000) {
+            hd.classList.remove("on"); // .on 제거
+            hd.classList.add("m");     // .m 추가
+        } else {
+            hd.classList.remove("m");  // .m 제거
+        }
+    }
+
+    // 초기 로딩 시 체크
+    checkWidth();
+
+    // 리사이즈 시 체크
+    window.addEventListener("resize", checkWidth);
+
+    // 옵저버 옵션
+    const observerOptions = {
+        root: null,
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        // 1000px 이하이면 IntersectionObserver 무시
+        if (window.innerWidth <= 1000) return;
+
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                hd.classList.add("on");
+            } else {
+                const anySectionIntersecting = sections.some(sec => 
+                    sec !== entry.target &&
+                    sec.getBoundingClientRect().bottom > 0 &&
+                    sec.getBoundingClientRect().top < window.innerHeight
+                );
+                if (!anySectionIntersecting) {
+                    hd.classList.remove("on");
+                }
+            }
+        });
+    }, observerOptions);
+
+    // 섹션 관찰 시작
+    sections.forEach(section => observer.observe(section));
+});
+</script>
+
+
+<link rel="StyleSheet" href="css/fullpage.css" type="text/css">
+<script src="js/fullpage.js"></script>
+
+
+<div id="callbacksDiv"></div>
+<ul id="menu">
+  <li data-menuanchor="Page1"><a href="#Page1">First slide</a></li>
+  <li data-menuanchor="Page2"><a href="#Page2">Second slide</a></li>
+  <li data-menuanchor="Page3"><a href="#Page3">Third slide</a></li>
+  <li data-menuanchor="Page4"><a href="#Page4">four slide</a></li>
+  <li data-menuanchor="Page5"><a href="#Page5">five slide</a></li>
+</ul>
+
+<div id="fullpage" tabindex="-1">
+    <div class="section" id="section1">
+      <div class="main_visual">
+        <div class="frame">
+              
+              <div class="swiper-container" id="visual_wrap">
+                <div class="swiper-wrapper rolling">
+                  <div class="swiper-slide visual01">
+                    <div class="wrap">
+                      <div class="text">
+                              <h2>Technology</h2>
+                              <p>인성기공, 신뢰를 만드는 차별화된 기술</p>
+                      </div>
+                    </div>
+                    <div class="img_board">
+                      <div class="bg"></div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide visual02" >
+                    <div class="wrap">
+                      <div class="text">
+                              <h2>Technology</h2>
+                              <p>인성기공, 신뢰를 만드는 차별화된 기술</p>
+                      </div>
+                    </div>
+                    <div class="img_board">
+                      <div class="bg"></div>
+                    </div>
+                  </div>
+            <div class="swiper-btn">
+              <div class="btn_wrap wrap">
+                <span class="swiper-button-prev"><</span>
+                <span class="swiper-button-next">></span>
+
+                
+
+                <div class="swiper-scrollbar"></div>
+              </div>
+            </div>
+                </div>
+            
+
+
+              </div>
+          </div>
+          
+      </div>
+    </div>
+    <div class="section" id="section2">
+      <section id="main_01" class="page pt">
+        <div class="wrap auto">
+          <div class="main_title">
+            <h2>Automating Efficiency</h2>
+            <h5>자동화 기술로 산업의 효율을 설계 하다</h5>
+            <p>인성기공(주)는 반송장치 제조를 기반으로
+                <br>완성차 자동화 설비, 친환경 설비, 연료전지 조립라인까지
+                <br>고객 맞춤형 자동화 솔루션을 제공합니다.</p>
+          </div>
+          <div class="main01_cont">
+            <div class="auto_1"><img src="img/main/auto.png" alt="자동차와 부품"></div>
+            <div class="auto_2">
+              <img src="img/main/auto_s01.png" alt="부품">
+              <img src="img/main/auto_s02.png" alt="부품">
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+    <div class="section" id="section3">
+      <section id="main_02" class="page pt">
+        <div class="wrap">
+          <div class="sec02_wrap">
+            <div class="left">
+              <div class="main_title">
+                <h2>KEY <br>Technology</h2>
+              </div>
+              <div>
+                <ul class="tabs">
+                  <li>Eco PT</li>
+                  <li>Auto Assembly</li>
+                  
+                </ul>
+                <div class="tabbox_text">
+                  <ul>
+                    <li>
+                      <div>전동화·PT 생산공정에 최적화된 <b>자동화 설비 구축</b>으로 <br> <b>안정적인 품질 확보와 생상성 향상</b>을 동시에 실현합니다.</div>
+                      <div>
+                        <p>
+                          <b>배터리 조립 설비</b>
+                          <span>: 고정밀 조립 공정을 통한 배터리 모듈·팩 생산 대응</span>
+                        </p>
+                        <p>
+                          <b>최신형 자동차용 모터 조립설비</b>
+                          <span>: 전동 모터 특성에 맞춘 정밀 조립 및 자동화 시스템 구축</span>
+                        </p>
+                        <p>
+                          <b>하이브리드 조립 설비</b>
+                          <span>: 유연한 최신형 하이브리드 미션 조립 라인 구축</span>
+                        </p>
+                      </div>
+                    </li>
+
+                    <li>
+                      <div>완성차 생산 공정 전반에 대한 이해를 바탕으로
+                      <br><b>안정성과 생산성을 고려한 자동화 조립 설비</b> 및 대형 라인 구축을 수행합니다.</div>
+                      <div>
+                        <p>
+                          <b>완성차 자동화 조립 설비</b>
+                          <span>: 차체 및 주요 공정에 적용 가능한 맞춤형 자동화 조립 시스템</span>
+                        </p>
+                        <p>
+                          <b>대형 생산라인 자동화 구축</b>
+                          <span>: 대량 생산 환경에 최적화된 효율적이고 안정적인 자동화 라인 구성</span>
+                        </p>
+                      </div>
+                    </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            
+            <div class="tabbox_img">
+              <ul>
+                <li><img src="img/main/key01.jpg" alt="핵심01"></li>
+                <li><img src="img/main/key02.jpg" alt="핵심02"></li>
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="section" id="section4">
+      <section id="main_03" class="page">
+          <ul>
+            <li>
+              <a href="sub/esge.html">
+                <p>환경경영</p>
+                <span>(Enviromental)</span>
+              </a>
+            </li>
+            <li>
+              <a href="sub/esgs.html">
+                <p>사회공헌</p>
+                <span>(Social)</span>
+              </a>
+            </li>
+            <li>
+              <a href="sub/esgg.html">
+                <p>지배구조</p>
+                <span>(Governance)</span>
+              </a>
+            </li>
+          </ul>
+
+      </section>
+    </div>
+    <div class="section" id="section5">
+      <section id="main_04" class="page pt">
+        <div class="wrap">
+          <div class="partner">
+            <h3>Partner</h3>
+            <ul>
+              <li><img src="img/main/partner01.jpg" alt="파트너"></li>
+              <li><img src="img/main/partner02.jpg" alt="파트너"></li>
+              <li><img src="img/main/partner03.jpg" alt="파트너"></li>
+              <li><img src="img/main/partner04.jpg" alt="파트너"></li>
+              <li><img src="img/main/partner05.jpg" alt="파트너"></li>
+            </ul>
+          </div>
+          <div class="certi">
+            <h3>Certificate</h3>
+            <ul>
+              <li><img src="img/main/certi01.jpg" alt="인증"></li>
+              <li><img src="img/main/certi02.jpg" alt="인증"></li>
+              <li><img src="img/main/certi03.jpg" alt="인증"></li>
+              <li><img src="img/main/certi20.jpg" alt="인증"></li>
+              <li><img src="img/main/certi04.jpg" alt="인증"></li>
+              <li><img src="img/main/certi05.jpg" alt="인증"></li>
+              <li><img src="img/main/certi06.jpg" alt="인증"></li>
+              <li><img src="img/main/certi07.jpg" alt="인증"></li>
+              <li><img src="img/main/certi08.jpg" alt="인증"></li>
+              <li><img src="img/main/certi09.jpg" alt="인증"></li>
+              <li><img src="img/main/certi10.jpg" alt="인증"></li>
+              <li><img src="img/main/certi11.jpg" alt="인증"></li>
+              <li><img src="img/main/certi12.jpg" alt="인증"></li>
+              <li><img src="img/main/certi13.jpg" alt="인증"></li>
+              <li><img src="img/main/certi14.jpg" alt="인증"></li>
+              <li><img src="img/main/certi15.jpg" alt="인증"></li>
+              <li><img src="img/main/certi16.jpg" alt="인증"></li>
+              <li><img src="img/main/certi17.jpg" alt="인증"></li>
+              <li><img src="img/main/certi18.jpg" alt="인증"></li>
+              <li><img src="img/main/certi19.jpg" alt="인증"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+
+     <div class="section fp-auto-height" id="section6">
+<script src="include/layout.js" data-include="footer-ko.html"></script>
+
+
+    </div>
+</div>
+
+
+<script>
+
+  $(function () {
+
+  var myFullpage = new fullpage('#fullpage', {
+    anchors: ['Page1', 'Page2', 'Page3', 'Page4', 'Page5', 'Page6'],
+    navigation: false,
+    //navigationPosition: 'right',
+    navigationTooltips: ['', '', '', ''],
+    responsiveWidth: 1081, // 1080px 이하에서는 일반 스크롤 사용
+    afterResponsive: function (isResponsive) {
+      if (isResponsive) {
+        console.log("풀페이지 비활성화됨");
+      } else {
+        console.log("풀페이지 활성화됨");
+      }
+    }
+  });
+
+  });
+
+//마퀴
+$(function () {
+  const ul = document.querySelector("#main_04 .certi ul");
+  ul.innerHTML += ul.innerHTML;
+});
+//마퀴--end
+
+
+$(function () {
+  $("#main_02 .tabs li").eq(0).addClass("on");
+  $("#main_02 .tabbox_text ul li").eq(0).show().siblings().hide();
+  $("#main_02 .tabbox_img ul li").eq(0).show().siblings().hide();
+
+
+  $("#main_02 .tabs li").click(function () {
+    $(this).addClass("on").siblings().removeClass("on");
+
+    var indexNum = $(this).index();
+    $("#main_02 .tabbox_text ul li").eq(indexNum).show().siblings().hide();
+    $("#main_02 .tabbox_img ul li").eq(indexNum).show().siblings().hide();
+
+  });
+});
+
+</script>
+</div>
+</body>
+</html>
